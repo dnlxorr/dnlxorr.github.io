@@ -1,111 +1,88 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="utf-8"/>
-        <title>Daniel Torres</title>
-        <link rel="stylesheet" type="text/css" href="assets/css/styles.css"/>
 
-    </head>
+<head>
+    <meta charset="utf-8" />
+    <title>Experience | Daniel Torres</title>
+    <link rel="stylesheet" type="text/css" href="assets/css/styles.css" />
+</head>
 
-    <body>
-        <header id="header">
-            <div class="center">
-                <div id="photo">
-                    <img src="assets/images/photo2.png" class="cv-photo" alt="Photo"/>
-                    <span id="name">
-                        <strong>Daniel Torres</strong>
-                    </span>
-                </div>
-
-                <nav id="menu">
-                    <ul>
-                        <li>
-                            <a href="index.html">Profile</a>
-                        </li>
-                        <li>
-                            <a href="moments.html">Moments</a>
-                        </li>
-                        <li>
-                            <a href="experience.html">Experience</a>
-                        </li>
-                        <li>
-                            <a href="contactMe.html">Contact Me</a>
-                        </li>
-                    </ul>
-                </nav>
-                <!--LIMPIAR FLOTADOS-->
-                <div class="clearfix"></div>
-            </div>    
-        </header>
-
-        <div id="slider" class="slider-small">
-            <h1>Experience</h1>
-        </div> 
-        
-        <div class="center">
-            <section id="content">
-                <!--LISTADO DE ARTICULOS-->
-                <div id="articles">
-                    <article class="article-item" id="article-template">
-                        <h1 class="subheader">Android Developer</h1>
-                        <span class="date">
-                           <strong>November 2022 - Present</strong> 
-                        </span>
-
-                        <ul class="experience-li">
-                            <li>
-                            Focused on developing Android software for mobility solutions and FinTech, usign clean architecture + SOLID principles. New devel- opments, bugfix and code maintaining.
-                            </li>
-                            <li>
-                            <strong>Projects:</strong> Interactive and dynamic forms generator for customer and bussines data collection, utilities manager for restricted de- vices such as electronic payment terminals, SDK and terminal mi- gration for FinTech dataphone application (Redeban, Colombia).
-                            </li>
-                            <li>
-                            <strong>Tools:</strong> Android Studio, Kotlin, Java, Coroutines, socket data trans- fer, API REST consumption, GitLab, Jenkins.
-                            </li>
-                            <li>
-                           Currently collaborating in the implementation of automated deploy-ments of data pipelines using CI/CD, enabling faster and more portable deployments.
-                            </li>
-                        </ul>
-
-                        <article class="article-item" id="article-template">
-                            <h1 class="subheader">Research Assistant</h1>
-                            <span class="date">
-                               <strong>August 2022 - Novemeber 2022</strong> 
-                            </span>
-    
-                            <ul class="experience-li">
-                                <li>
-                                Characterizing the physical properties in noncollinear antiferro-magnets for spintronics and straintronics devices.
-                                </li>
-                                <li>
-                                <strong>Projects:</strong> Modelling several crystalline compounds, and calculation of their physical transport properties.
-                                </li>
-                                <li>
-                                <strong>Tools:</strong> Android Studio, Kotlin, Java, Coroutines, socket data trans- fer, API REST consumption, GitLab, Jenkins.Vienna Abinitio Simulation Package (VASP), Wannier90, VASPKIT, p4vasp, Python.
-                                </li>
-                            </ul>
-                            
-    
-
-                        <div class="clearfix"></div>
-
-                    </article>
-
-                    <!--Añadir articulos via JS-->
-                </div>
-               
-            </section>
-
-            <div class="clearfix"></div>
+<body>
+    <div id="top-bar">
+        <div id="site-name">
+            <h1><a href="index.html" style="color: inherit; text-decoration: none;">Daniel Torres</a></h1>
         </div>
 
-        <footer id="footer">
-            <divc class="center">
-                <p>
-                    &copy; Daniel Torres
-                </p>
-            </divc>
-        </footer>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Profile</a></li>
+                <!-- <li><a href="presentations.html">Presentations</a></li> -->
+                <li><a href="moments.html">Moments</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+        <div class="clearfix"></div>
+    </div>
 
-    </body>
+    <div id="slider" class="slider-small">
+        <h1>Experience</h1>
+    </div>
+
+    <div class="center">
+        <section id="content">
+            <div id="articles">
+                <article class="article-item">
+                    <h1 class="subheader">Software Developer - Independent, Colombia</h1>
+                    <span class="date"><strong>August 2021 - Present</strong></span>
+                    <ul class="experience-li">
+                        <li>Consultant software developer for businesses and individuals, focused on good practices native and multiplatform applications.</li>
+                        <li><strong>Projects:</strong> Professor App and Student App.</li>
+                        <li><strong>Tools:</strong> Android Studio, Kotlin, Kotlin Multiplatform, Swift, web sockets, REST, GitLab.</li>
+                        <li>Currently leading a team of developers and scientists to create a complete ecosystem of mobile and web tools for the management of academic processes at the university and school levels, including automation and data management. Automating integration &amp; deployment processes, enabling a faster and more reliable production cycle.</li>
+                    </ul>
+                </article>
+
+                <article class="article-item">
+                    <h1 class="subheader">Professor of Physics - Universidad de Pamplona, Norte de Santander, Colombia</h1>
+                    <span class="date"><strong>August 2024 - Present</strong></span>
+                    <ul class="experience-li">
+                        <li>Teaching physics to undergraduate students, focused on the development of critical thinking and problem-solving skills. Leading research projects in the field of condensed matter physics with applications to quantum computing, and supervising undergraduate and graduate students in their research projects.</li>
+                        <li><strong>Projects:</strong> Storage devices in antiferromagnets using spin-orbit torque as the switching mechanism and anomalous Hall conductivity as the measurement tool.</li>
+                        <li><strong>Tools:</strong> Vienna Abinitio Simulation Package (VASP), Quantum ESPRESSO, Wannier90, VASPKIT, p4vasp, VESTA, Python, C++, Rust, Linux, MacOS.</li>
+                        <li>Currently leading the development of a new research line in the field of quantum computing, focused on the study of novel materials with topological properties and their applications to quantum computing, such as fault-tolerant quantum computing, antiferromagnetic storage devices, and quantum transducers.</li>
+                    </ul>
+                </article>
+
+                <article class="article-item">
+                    <h1 class="subheader">Android Developer at W&amp;M, Remote, Colombia</h1>
+                    <span class="date"><strong>November 2022 - February 2026</strong></span>
+                    <ul class="experience-li">
+                        <li>Focused on developing Android software for mobility solutions and FinTech, using clean architecture + SOLID principles. New developments, bugfix and code maintaining.</li>
+                        <li><strong>Projects:</strong> Forms for data collection, utilities manager for restricted devices such as POS devices, migrations, and FinTech applications for clients such as Redeban - Colombia, TCC, Bancolombia, and Acueducto Metropolitano de Bucaramanga.</li>
+                        <li><strong>Tools:</strong> Android Studio, Kotlin, Java, Coroutines, web socket, REST, GitLab, Jenkins.</li>
+                    </ul>
+                </article>
+
+                <article class="article-item">
+                    <h1 class="subheader">Research Assistant at Universidad Industrial de Santander, Bucaramanga, Colombia</h1>
+                    <span class="date"><strong>August 2022 - November 2022</strong></span>
+                    <ul class="experience-li">
+                        <li>Characterizing the physical properties in noncollinear antiferromagnets for spintronics and straintronics devices with applications to quantum computing.</li>
+                        <li><strong>Projects:</strong> Modelling several crystalline compounds, and calculation of their electronic transport properties.</li>
+                        <li><strong>Tools:</strong> Vienna Abinitio Simulation Package (VASP), Quantum ESPRESSO, Wannier90, VASPKIT, p4vasp, VESTA, Python, C++, Rust, Linux, MacOS.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        <div class="clearfix"></div>
+    </div>
+
+    <footer id="footer">
+        <div class="center">
+            <p>&copy; Daniel Torres</p>
+        </div>
+    </footer>
+</body>
+
 </html>

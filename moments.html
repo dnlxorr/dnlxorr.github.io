@@ -3,41 +3,27 @@
 
 <head>
     <meta charset="utf-8" />
-    <title>Daniel Torres</title>
+    <title>Moments | Daniel Torres</title>
     <link rel="stylesheet" type="text/css" href="assets/css/styles.css" />
-
 </head>
 
 <body>
-    <header id="header">
-        <div class="center">
-            <div id="photo">
-                <img src="assets/images/photo2.png" class="cv-photo" alt="Photo" />
-                <span id="name">
-                    <strong>Daniel Torres</strong>
-                </span>
-            </div>
-
-            <nav id="menu">
-                <ul>
-                    <li>
-                        <a href="index.html">Profile</a>
-                    </li>
-                    <li>
-                        <a href="moments.html">Moments</a>
-                    </li>
-                    <li>
-                        <a href="experience.html">Experience</a>
-                    </li>
-                    <li>
-                        <a href="contactMe.html">Contact Me</a>
-                    </li>
-                </ul>
-            </nav>
-            <!--LIMPIAR FLOTADOS-->
-            <div class="clearfix"></div>
+    <div id="top-bar">
+        <div id="site-name">
+            <h1><a href="index.html" style="color: inherit; text-decoration: none;">Daniel Torres</a></h1>
         </div>
-    </header>
+
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Profile</a></li>
+                <!-- <li><a href="presentations.html">Presentations</a></li> -->
+                <li><a href="moments.html">Moments</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+        <div class="clearfix"></div>
+    </div>
 
     <div id="slider" class="slider-small">
         <h1>Memorable Moments</h1>
@@ -45,30 +31,67 @@
 
     <div class="moments-list">
         <div class="moment-item">
-            <img src="assets/images/ai_agueda_gallardo.jpeg" alt="Moment 1" />
+            <img src="assets/images/wm_last_day.jpg" alt="Moment 10" />
+            <div class="moment-caption">
+                <span class="date">2026-02-27</span>
+                <span class="place">Pamplona, Norte de Santander, Colombia</span>
+                <span class="description">My last day at W&amp;M but not my last day in software.</span>
+            </div>
+        </div>
+        <div class="moment-item">
+            <img src="assets/images/2025_year_farewell_up_meeting.jpg" alt="Moment 9" />
+            <div class="moment-caption">
+                <span class="date">2025-12-22</span>
+                <span class="place">Pamplona, Norte de Santander, Colombia</span>
+                <span class="description">Year farewell meeting with my colleagues and friends from Universidad de Pamplona.</span>
+            </div>
+        </div>
+        <div class="moment-item">
+            <img src="assets/images/2025_simposio_internacional_fisica_up.jpg" alt="Moment 8" />
+            <div class="moment-caption">
+                <span class="date">2025-11-06</span>
+                <span class="place">Pamplona, Norte de Santander, Colombia</span>
+                <span class="description">Attending the International Physics Symposium at Universidad de Pamplona.</span>
+            </div>
+        </div>
+        <div class="moment-item">
+            <img src="assets/images/2025_first_term_students_welcom_up.jpg" alt="Moment 7" />
+            <div class="moment-caption">
+                <span class="date">2025-03-05</span>
+                <span class="place">Pamplona, Norte de Santander, Colombia</span>
+                <span class="description">Welcoming Physics students to the first term students at Universidad de Pamplona.</span>
+            </div>
+        </div>
+        <div class="moment-item">
+            <img src="assets/images/ai_agueda_gallardo.jpeg" alt="Moment 6" />
             <div class="moment-caption">
                 <span class="date">2024-08-28</span>
                 <span class="place">Pamplona, Norte de Santander, Colombia</span>
-                <span class="description">AI Presentation at Colegio Agueda Gallardo</span>
+                <span class="description">AI Presentation at Colegio Agueda Gallardo.</span>
             </div>
         </div>
-
+        <div class="moment-item">
+            <img src="assets/images/cerro_santisimo.jpeg" alt="Moment 5" />
+            <div class="moment-caption">
+                <span class="date">2024-01-20</span>
+                <span class="place">Cerro Santisimo, Bucaramanga, Colombia</span>
+                <span class="description">W&amp;M - Android Team meeting.</span>
+            </div>
+        </div>
         <div class="moment-item">
             <img src="assets/images/starting_android_dev.jpeg" alt="Moment 4" />
             <div class="moment-caption">
-                <span class="date">2024-01-20</span>
-                <span class="place">Cerro Santisimo, Bucaramanga, Colombia
-                </span>
-                <span class="description">W&M - Android Team meeting</span>
+                <span class="date">2023-07-05</span>
+                <span class="place">Santa Marta, Magdalena, Colombia</span>
+                <span class="description">At the beginning of my developer journey.</span>
             </div>
         </div>
-
         <div class="moment-item">
             <img src="assets/images/phd_title.jpeg" alt="Moment 3" />
             <div class="moment-caption">
                 <span class="date">2023-12-15</span>
                 <span class="place">Bucaramanga, Colombia</span>
-                <span class="description">Celebrating my PhD graduation with my beloved wife</span>
+                <span class="description">Celebrating my PhD graduation with my beloved wife, Cinthia, to whom I dedicate this achievement.</span>
             </div>
         </div>
         <div class="moment-item">
@@ -76,17 +99,23 @@
             <div class="moment-caption">
                 <span class="date">2023-12-15</span>
                 <span class="place">Bucaramanga, Colombia</span>
-                <span class="description">Receiving my PhD degree from Universidad Industrial de Santander</span>
+                <span class="description">Receiving my PhD degree from Universidad Industrial de Santander.</span>
             </div>
         </div>
-
+        <div class="moment-item">
+            <img src="assets/images/2012_plasma_physics_congress.jpg" alt="Moment 1" />
+            <div class="moment-caption">
+                <span class="date">2012-06-08</span>
+                <span class="place">Universidad Pontificia Bolivariana, Bucaramanga, Colombia</span>
+                <span class="description">A long time ago when I served as organizer for the International Plasma Physics Congress with some colleagues and friends.</span>
+            </div>
+        </div>
     </div>
+
     <footer id="footer">
-        <divc class="center">
-            <p>
-                &copy; Daniel Torres
-            </p>
-        </divc>
+        <div class="center">
+            <p>&copy; Daniel Torres</p>
+        </div>
     </footer>
 
 </body>
